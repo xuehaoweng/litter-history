@@ -54,7 +54,7 @@ export const figures = [
     tags: ["北宋", "印刷术", "四大发明"],
   },
   {
-    id: "zhugejliang",
+    id: "zhugeliang",
     name: "诸葛亮",
     title: "三国第一谋士",
     emoji: "🪄",
@@ -63,7 +63,7 @@ export const figures = [
     tags: ["三国", "蜀国", "神机妙算"],
   },
   {
-    id: "zhenghe",
+    id: "zhenghe-figure",
     name: "郑和",
     title: "伟大的航海家",
     emoji: "⛵",
