@@ -1,0 +1,51 @@
+.wrap {
+  padding: 0 0 8px;
+}
+
+.banner {
+  border-radius: var(--card-radius);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s, box-shadow 0.25s;
+  overflow: hidden;
+  position: relative;
+}
+.banner:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+
+.content { flex: 1; color: #fff; }
+
+.tag {
+  display: inline-block;
+  background: rgba(255,255,255,0.25);
+  border-radius: 12px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-family: 'ZCOOL KuaiLe', cursive;
+  font-size: clamp(18px, 4vw, 26px);
+  margin-bottom: 8px;
+}
+
+.desc {
+  font-size: 14px;
+  opacity: 0.9;
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+.emoji {
+  font-size: 80px;
+  opacity: 0.3;
+  position: absolute;
+  right: 24px;
+  bottom: -10px;
+  line-height: 1;
+}
